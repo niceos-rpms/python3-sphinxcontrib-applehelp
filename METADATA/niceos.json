@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-sphinxcontrib-applehelp:python3-sphinxcontrib-applehelp:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools"
+    ],
+    "Provides": [
+      "python%{python3_version}dist(sphinxcontrib-applehelp)"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/sphinxcontrib-applehelp@2.0.0",
+    "purl_rpm": "pkg:rpm/python3-sphinxcontrib-applehelp@2.0.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "sphinxcontrib-applehelp",
+      "version": "2.0.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7b6def9ae0cee66b64aabf13eecb13f2ac1df974c1462cd3ad5d43457648d17c",
+  "metadata_format": 2,
+  "package_dir": "python3-sphinxcontrib-applehelp",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-sphinxcontrib-applehelp.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "sphinxcontrib_applehelp-2.0.0.tar.gz",
+        "gost12": "083dd9af4badd90b3677d40592e807dcb37190ac6a03dbd9abdfb5c394bc7d21",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "sphinxcontrib_applehelp-2.0.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/s/sphinxcontrib-applehelp/sphinxcontrib_applehelp-2.0.0.tar.gz",
+        "sha256": "2f29ef331735ce958efa4734873f084941970894c6090408b079c61b2e1c06d1",
+        "size": 20053,
+        "token": "https://files.pythonhosted.org/packages/source/s/sphinxcontrib-applehelp/sphinxcontrib_applehelp-2.0.0.tar.gz",
+        "wanted": "sphinxcontrib_applehelp-2.0.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.0.0-1",
+    "gost12": "5e813b94de5ad4077d86b1c3d705c0eb110f23c68384eed3cb7158cd65050c83",
+    "license": "MIT",
+    "name_tag": "python3-sphinxcontrib-applehelp",
+    "preprocessed_sha256": "79e68bdf2925e2cce9e0ceeb6146775879cbd4f104209bf8eb3e6a4ce6c9e3c3",
+    "release": "1",
+    "sha256": "616374e0fb3d08427b42e36425a567df3f1b7f238e27a2603656fa85bc3c82da",
+    "summary": "Sphinx extension for building Apple Help documentation",
+    "url": "https://pypi.org/project/sphinxcontrib-applehelp",
+    "version": "2.0.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "sphinxcontrib_applehelp-2.0.0.tar.gz",
+      "gost12": "083dd9af4badd90b3677d40592e807dcb37190ac6a03dbd9abdfb5c394bc7d21",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "sphinxcontrib_applehelp-2.0.0.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/s/sphinxcontrib-applehelp/sphinxcontrib_applehelp-2.0.0.tar.gz",
+      "sha256": "2f29ef331735ce958efa4734873f084941970894c6090408b079c61b2e1c06d1",
+      "size": 20053,
+      "token": "https://files.pythonhosted.org/packages/source/s/sphinxcontrib-applehelp/sphinxcontrib_applehelp-2.0.0.tar.gz",
+      "wanted": "sphinxcontrib_applehelp-2.0.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-sphinxcontrib-applehelp",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.0.0-1",
+    "name": "python3-sphinxcontrib-applehelp",
+    "release": "1",
+    "version": "2.0.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-sphinxcontrib-applehelp.spec",
+    "gost12": "5e813b94de5ad4077d86b1c3d705c0eb110f23c68384eed3cb7158cd65050c83",
+    "preprocessed_sha256": "79e68bdf2925e2cce9e0ceeb6146775879cbd4f104209bf8eb3e6a4ce6c9e3c3",
+    "sha256": "616374e0fb3d08427b42e36425a567df3f1b7f238e27a2603656fa85bc3c82da"
+  }
+}

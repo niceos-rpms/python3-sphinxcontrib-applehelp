@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/sphinxcontrib-applehelp"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-sphinxcontrib-applehelp",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-sphinxcontrib-applehelp"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "616374e0fb3d08427b42e36425a567df3f1b7f238e27a2603656fa85bc3c82da"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7b6def9ae0cee66b64aabf13eecb13f2ac1df974c1462cd3ad5d43457648d17c"
+        }
+      ],
+      "purl": "pkg:rpm/python3-sphinxcontrib-applehelp@2.0.0-1",
+      "type": "library",
+      "version": "2.0.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2f29ef331735ce958efa4734873f084941970894c6090408b079c61b2e1c06d1"
+        }
+      ],
+      "name": "sphinxcontrib_applehelp-2.0.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/s/sphinxcontrib-applehelp/sphinxcontrib_applehelp-2.0.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sphinxcontrib_applehelp-2.0.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "sphinxcontrib-applehelp",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-sphinxcontrib-applehelp"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-sphinxcontrib-applehelp"
+        }
+      ],
+      "purl": "pkg:pypi/sphinxcontrib-applehelp@2.0.0",
+      "type": "library",
+      "version": "2.0.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/sphinxcontrib-applehelp"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-sphinxcontrib-applehelp",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-sphinxcontrib-applehelp"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "616374e0fb3d08427b42e36425a567df3f1b7f238e27a2603656fa85bc3c82da"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7b6def9ae0cee66b64aabf13eecb13f2ac1df974c1462cd3ad5d43457648d17c"
+        }
+      ],
+      "purl": "pkg:rpm/python3-sphinxcontrib-applehelp@2.0.0-1",
+      "type": "library",
+      "version": "2.0.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
